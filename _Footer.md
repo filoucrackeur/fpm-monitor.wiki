@@ -1,0 +1,1 @@
+**fpm-monitor** — MIT licensed · [Repository](https://github.com/filoucrackeur/fpm-monitor) · [Releases](https://github.com/filoucrackeur/fpm-monitor/releases) · [Issues](https://github.com/filoucrackeur/fpm-monitor/issues)
