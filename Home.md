@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/filoucrackeur/fpm-monitor/main/docs/logo.png" alt="fpm-monitor" width="760">
+</p>
+
 # fpm-monitor wiki
 
 **fpm-monitor** is a PHP-FPM pool monitor written in Rust (a port of
